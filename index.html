@@ -241,6 +241,19 @@ a{color:var(--gold)}
 .step small,.fl span,.evo span,.kpi span,.pill span{text-align:left}
 
 
+.links-l{display:grid;gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.links-l li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;border-bottom:1px solid var(--line2);padding:0 0 10px;text-align:left}
+@media(max-width:600px){.links-l li{flex-wrap:wrap}.links-l a{white-space:normal}}
+.links-l li:last-child{border-bottom:0;padding-bottom:0}
+.links-l a{color:var(--gold);text-decoration:none;font-weight:500;white-space:nowrap}
+.links-l a:hover{text-decoration:underline}
+.links-l span{color:#d8d3c6}
+.pct{font-family:"Cormorant Garamond",serif;font-size:46px;color:var(--gold);line-height:1;display:block;margin-bottom:8px}
+#material .grid,#vemos .grid.leaks{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.who div{border:1px solid var(--line2);border-radius:var(--r);padding:18px 20px;background:var(--card)}
+.who b{display:block;font-family:"Cinzel",serif;font-size:13px;letter-spacing:.12em;color:var(--gold);margin-bottom:6px;text-transform:uppercase}
+.who p{margin:0;font-size:15px}
 </style>
 </head>
 <body>
@@ -278,8 +291,8 @@ a{color:var(--gold)}
 <a class="logo" href="#top"><svg width="26" height="30" viewBox="0 0 30 34" aria-hidden="true"><path d="M15 1 28.5 9v16L15 33 1.5 25V9Z" fill="none" stroke="#C9A84C" stroke-width="1.6"/><path d="m9.5 17.5 4 4 7.5-8.5" fill="none" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>CLOSER <b>SEARCH</b></span></a>
 <div class="links" id="links">
 <div class="ndd"><button type="button" class="ndd-b">Tu proyecto <span class="caret">▾</span></button><div class="ndd-m"><a href="#resumen"><i>01</i>En resumen</a><a href="#negocio"><i>02</i>A qué te dedicas</a><a href="#oferta"><i>03</i>El recorrido y tu oferta</a><a href="#fuera"><i>04</i>Lo que hemos visto desde fuera</a><a href="#vemos"><i>05</i>Lo que vemos</a></div></div>
-<div class="ndd"><button type="button" class="ndd-b">La propuesta <span class="caret">▾</span></button><div class="ndd-m"><a href="#equipo"><i>06</i>Dónde actuaría el equipo de cierre</a><a href="#perfiles"><i>07</i>Tu equipo, ya preseleccionado</a><a href="#sistema"><i>08</i>Tu sistema comercial</a><a href="#numeros"><i>09</i>Tus números</a></div></div>
-<div class="ndd"><button type="button" class="ndd-b">Closer Search <span class="caret">▾</span></button><div class="ndd-m"><a href="#trabajo"><i>10</i>Cómo trabajamos</a><a href="#trabajo" data-go="comision"><i>·</i>Una sola comisión por toda la gestión</a><a href="#siguiente"><i>11</i>El siguiente paso</a></div></div>
+<div class="ndd"><button type="button" class="ndd-b">La propuesta <span class="caret">▾</span></button><div class="ndd-m"><a href="#equipo"><i>06</i>Dónde actuaría el equipo de cierre</a><a href="#perfiles"><i>07</i>Tu equipo, ya preseleccionado</a><a href="#sistema"><i>08</i>Tu sistema comercial</a><a href="#numeros"><i>09</i>Tus números</a><a href="#material"><i>11</i>Tu material y tus enlaces</a></div></div>
+<div class="ndd"><button type="button" class="ndd-b">Closer Search <span class="caret">▾</span></button><div class="ndd-m"><a href="#trabajo"><i>10</i>Cómo trabajamos</a><a href="#trabajo" data-go="comision"><i>·</i>Una sola comisión por toda la gestión</a><a href="#siguiente"><i>12</i>El siguiente paso</a></div></div>
 </div>
 <button class="burger" type="button" id="burger" aria-label="Abrir el menú" aria-expanded="false">☰</button>
 <a class="cta-s" href="#siguiente">Siguiente paso</a>
@@ -402,6 +415,14 @@ a{color:var(--gold)}
 <li><b>Quien no decide en la llamada</b>Necesita un seguimiento constante y respetuoso que hoy compite con todo lo demás.</li>
 </ol></div>
 </div>
+<h3 class="sub rv">Las cuatro fugas que señala tu Growth Plan</h3>
+<div class="grid leaks">
+<div class="card rv"><span class="pct">~4.000</span><h3>Contenido que emociona y no pide nada</h3><p>Interacciones al mes que no se convierten en conversación porque la pieza termina en reflexión. Una sola llamada a la acción por pieza y un reel vendedor por semana.</p></div>
+<div class="card rv"><span class="pct">93 %</span><h3>Interés que se va sin dejar rastro</h3><p>Quien ve el perfil y la web y se marcha sin dejar contacto. Por eso el test pasa a ser la puerta principal y pide correo y WhatsApp.</p></div>
+<div class="card rv"><span class="pct">60 %</span><h3>Leads que se enfrían en 72 horas</h3><p>Quien deja su contacto y no recibe nada en tres días vuelve al principio. La nutrición arranca a los diez minutos y el setter la sostiene. <b>Aquí actúa el equipo.</b></p></div>
+<div class="card rv"><span class="pct">38 %</span><h3>Sesiones agendadas que no ocurren</h3><p>No es desinterés, es que entre el agendado y la llamada no pasa nada que sostenga la decisión. Confirmación, recordatorios y recuperación del no-show. <b>Aquí actúa el equipo.</b></p></div>
+</div>
+<p class="foot rv">Estimaciones de tu Growth Plan 2026. Las dos últimas fugas son exactamente el trabajo diario de un setter dedicado, y la que hay entre la sesión y la decisión es el trabajo del closer.</p>
 </div></section>
 
 <section class="sec alt" id="equipo"><div class="wrap">
@@ -499,6 +520,35 @@ a{color:var(--gold)}
 <div class="card rv"><h3>«¿Me garantizas resultados?»</h3><p>No. Se garantiza el método y el acompañamiento, y el trabajo lo hace la persona. La honestidad cierra más que la promesa.</p></div>
 <div class="card rv"><h3>Siete datos por sesión</h3><p>Detonante literal, perfil, pérdida, objeción, momento de la decisión, motivo real si no compra y origen. Cada viernes vuelven a tu contenido.</p></div>
 </div>
+<h3 class="sub rv">La nutrición que sostiene cada lead</h3>
+<div class="tscroll rv"><table class="tbl">
+<thead><tr><th>Cuándo</th><th>Canal</th><th>Qué hace</th></tr></thead><tbody>
+<tr><td data-l="Cuándo">10 minutos</td><td data-l="Canal">Correo</td><td data-l="Qué hace">Entrega el resultado del test. No vende nada, demuestra que aquí se cumple lo prometido.</td></tr>
+<tr><td data-l="Cuándo">Día 1</td><td data-l="Canal">Correo</td><td data-l="Qué hace">Por qué fallaron los intentos anteriores, el correo que más se responde.</td></tr>
+<tr><td data-l="Cuándo">Día 2</td><td data-l="Canal">WhatsApp</td><td data-l="Qué hace">Tu audio de 40 segundos sobre su resultado, sin vender.</td></tr>
+<tr><td data-l="Cuándo">Días 3 y 5</td><td data-l="Canal">Correo</td><td data-l="Qué hace">Una historia de su perfil y contenido de método que genera autoridad.</td></tr>
+<tr><td data-l="Cuándo">Día 6</td><td data-l="Canal">WhatsApp del setter</td><td data-l="Qué hace">Una pregunta abierta y concreta, nunca una oferta.</td></tr>
+<tr><td data-l="Cuándo">Días 8 y 11</td><td data-l="Canal">Correo</td><td data-l="Qué hace">Cómo trabajas y con quién no, y un caso real con permiso.</td></tr>
+<tr><td data-l="Cuándo">Día 12</td><td data-l="Canal">WhatsApp del setter</td><td data-l="Qué hace">La invitación a la sesión de claridad con dos horarios concretos.</td></tr>
+<tr><td data-l="Cuándo">Día 14</td><td data-l="Canal">Correo</td><td data-l="Qué hace">¿Hablamos 20 minutos? Una sola acción, el enlace de agenda.</td></tr>
+</tbody></table></div>
+<h3 class="sub rv">Los umbrales que hacen sonar la alarma</h3>
+<div class="tscroll rv"><table class="tbl">
+<thead><tr><th>Etapa</th><th>Hoy</th><th>Mes 6</th><th>Alarma</th><th>Qué se revisa esa semana</th></tr></thead><tbody>
+<tr><td data-l="Etapa">Lead activo sobre lead</td><td data-l="Hoy">40 %</td><td data-l="Mes 6">70 %</td><td data-l="Alarma">menos de 55 %</td><td data-l="Qué se revisa">Los tres primeros correos de la nutrición</td></tr>
+<tr><td data-l="Etapa">Agendado sobre lead activo</td><td data-l="Hoy">25 %</td><td data-l="Mes 6">20 %</td><td data-l="Alarma">menos de 15 %</td><td data-l="Qué se revisa">Si el setter califica mal o pide la llamada demasiado pronto</td></tr>
+<tr><td data-l="Etapa">Asistencia</td><td data-l="Hoy">62 %</td><td data-l="Mes 6">78 %</td><td data-l="Alarma">menos de 70 %</td><td data-l="Qué se revisa">La confirmación y los recordatorios de 24 y 2 horas</td></tr>
+<tr><td data-l="Etapa">Cierre sobre asistencia</td><td data-l="Hoy">23 %</td><td data-l="Mes 6">20 %</td><td data-l="Alarma">menos de 15 %</td><td data-l="Qué se revisa">Personas no calificadas o la objeción de precio tratada tarde</td></tr>
+</tbody></table></div>
+<p class="foot rv">Umbrales de tu Growth Plan. Que el porcentaje de cierre baje al crecer el volumen está bien, porque lo que importa es el número de decisiones. Un 20 % de muchas sesiones vale más que un 23 % de pocas.</p>
+<h3 class="sub rv">Quién hace qué</h3>
+<div class="who rv">
+<div><b>Tú</b><p>El mensaje, el método y las personas que acompañas. Tocas lo comercial solo en cuatro momentos por semana, la grabación, el panel del lunes, el calendario del jueves y el directo quincenal.</p></div>
+<div><b>Edu y tu agencia</b><p>La publicidad, los anuncios y el mensaje del podcast. Una sesión mensual de una hora con el equipo, si hace falta, y el Sheet al día como punto de encuentro.</p></div>
+<div><b>El setter</b><p>Abre conversaciones, califica, agenda y asegura la asistencia. No vende ni habla de precio.</p></div>
+<div><b>El closer</b><p>Conduce la sesión de claridad, propone un solo camino, hace el seguimiento y registra lo que aprende en cada llamada.</p></div>
+<div><b>Closer Search</b><p>Selecciona, forma y dirige al equipo, mide cada semana y se coordina contigo y con Edu.</p></div>
+</div>
 <h3 class="sub rv">La guía de ventas que acompaña cada conversación</h3>
 <div class="window rv" aria-label="Vista previa de la guía de ventas">
 <div class="wbar"><i></i><i></i><i></i><span>Guía de ventas · Sin Máscaras · vista previa</span></div>
@@ -527,6 +577,15 @@ a{color:var(--gold)}
 </div>
 </div>
 <p class="foot rv">El importe medio parte del Online 7 Días, US$290, tu primera prioridad. La mezcla calcula unas siete de cada diez decisiones en el Online 7 Días, dos en la Membresía y una en el Personalizado. El techo del Personalizado lo pone tu capacidad de acompañar en 1 a 1.</p>
+<h3 class="sub rv">Lo que proyecta tu propio Growth Plan</h3>
+<div class="tscroll rv"><table class="tbl">
+<thead><tr><th>Indicador</th><th>Hoy (estimado)</th><th>Mes 3</th><th>Mes 6</th><th>Mes 12</th></tr></thead><tbody>
+<tr><td data-l="Indicador">Leads captados al mes</td><td data-l="Hoy">120</td><td data-l="Mes 3">180</td><td data-l="Mes 6">270</td><td data-l="Mes 12">405</td></tr>
+<tr><td data-l="Indicador">Llamadas agendadas al mes</td><td data-l="Hoy">21</td><td data-l="Mes 3">45</td><td data-l="Mes 6">85</td><td data-l="Mes 12">137</td></tr>
+<tr><td data-l="Indicador">Asistencia</td><td data-l="Hoy">60 %</td><td data-l="Mes 3">70 %</td><td data-l="Mes 6">75 %</td><td data-l="Mes 12">80 %</td></tr>
+<tr><td data-l="Indicador">Ventas de alto ticket al mes</td><td data-l="Hoy">3</td><td data-l="Mes 3">8</td><td data-l="Mes 6">17</td><td data-l="Mes 12">33</td></tr>
+</tbody></table></div>
+<p class="foot rv">Estimaciones de tu agencia, no datos exactos, y calculadas con los precios anteriores. Las recogemos porque fijan el ritmo que el equipo tiene que sostener. Con 21 llamadas al mes basta un closer. Tu propio plan dice que, si el volumen se dispara, se incorpora un segundo closer antes de subir la publicidad, porque el cuello de botella pasa a ser la llamada.</p>
 </div></section>
 
 <section class="sec" id="trabajo"><div class="wrap">
@@ -601,8 +660,33 @@ a{color:var(--gold)}
 </div></section>
 
 
+<section class="sec alt" id="material"><div class="wrap">
+<div class="head rv"><div><div class="num">11 · Tu material, ya en nuestras manos</div><h2>Todo lo que nos has dado, en un solo sitio</h2></div><p>Con esto escribimos la guía de ventas y formamos al equipo antes de su primera conversación. Lo que nos has confirmado por escrito manda sobre cualquier documento anterior.</p></div>
+<div class="grid">
+<div class="card rv"><h3>Enlaces de pago en Hotmart</h3><p>Los que usará el closer para cerrar en la misma llamada, por orden de prioridad.</p>
+<ul class="links-l">
+<li><span>1 · Online 7 Días · $290</span><a href="https://pay.hotmart.com/N104490039S" target="_blank" rel="noopener">Abrir →</a></li>
+<li><span>2 · Membresía Bravo · $87/mes</span><a href="https://pay.hotmart.com/B104502398U" target="_blank" rel="noopener">Abrir →</a></li>
+<li><span>3 · Personalizado 2 meses · $1.389</span><a href="https://pay.hotmart.com/B104585936U" target="_blank" rel="noopener">Abrir →</a></li>
+<li><span>4 · Sesión de Coaching · $150</span><a href="https://pay.hotmart.com/P105742610R?off=u60myhx9" target="_blank" rel="noopener">Abrir →</a></li>
+<li><span>5 · Ebook · $5</span><a href="https://go.hotmart.com/P101435601L?dp=1" target="_blank" rel="noopener">Abrir →</a></li>
+<li><span>5 · Guía para familiares · $3,90</span><a href="https://pay.hotmart.com/L103933128L?off=a9ka3dti" target="_blank" rel="noopener">Abrir →</a></li>
+</ul></div>
+<div class="card rv"><h3>Tus canales</h3><p>Donde el equipo escucha cómo hablas antes de hablar en tu nombre.</p>
+<ul class="links-l">
+<li><span>Web y test de autoconciencia</span><a href="https://lucianabravo.com" target="_blank" rel="noopener">lucianabravo.com →</a></li>
+<li><span>Instagram</span><a href="https://www.instagram.com/lubravow/" target="_blank" rel="noopener">@lubravow →</a></li>
+<li><span>YouTube y podcast «Mi Vida Sin Máscaras»</span><a href="https://www.youtube.com/@LuBravoW" target="_blank" rel="noopener">@LuBravoW →</a></li>
+<li><span>TikTok</span><a href="https://www.tiktok.com/@soylucianabravo" target="_blank" rel="noopener">@SoyLucianaBravo →</a></li>
+<li><span>WhatsApp comercial, el del equipo</span><a href="https://wa.me/51987928958" target="_blank" rel="noopener">+51 987 928 958 →</a></li>
+</ul></div>
+<div class="card rv"><h3>Registro de leads y grabaciones</h3><p>Hemos recibido tu Google Sheet de leads, que será el único registro del equipo, y seis grabaciones de sesiones de claridad. Con ellas el closer aprende tu tono y tus frases antes de su primera sesión.</p><p>Por la privacidad de las personas que aparecen, esos enlaces no se publican en este informe. Se comparten solo con el equipo seleccionado, bajo acuerdo de confidencialidad.</p></div>
+<div class="card rv"><h3>Tu Growth Plan 2026 y tus manuales</h3><p>De ahí tomamos los tres perfiles, las cinco preguntas del setting, las seis fases de la sesión, las objeciones, la nutrición, el protocolo de asistencia, los umbrales y los siete datos por llamada.</p><p>Los precios, los productos y los nombres del equipo que aparecen en ellos están desactualizados. Manda lo que nos has confirmado y lo que publica tu web.</p></div>
+</div>
+</div></section>
+
 <section class="final" id="siguiente"><div class="wrap">
-<div class="eyebrow rv">11 · El siguiente paso</div>
+<div class="eyebrow rv">12 · El siguiente paso</div>
 <h2 class="rv">Hablemos de tu equipo de cierre</h2>
 <p class="rv">En la llamada de diagnóstico repasamos juntos este informe, resolvemos lo que todavía no está claro de tus productos y tus condiciones, y vemos cómo arrancaría el equipo. Si encaja, te explico cómo trabajaríamos. Si no encaja, te lo diré con total transparencia.</p>
 <p class="rv" style="margin-top:22px;color:var(--gold2)">Nos vemos el miércoles 16 de diciembre a la 1 de la tarde, hora de Perú.</p>
